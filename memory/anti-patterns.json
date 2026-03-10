@@ -1,0 +1,7 @@
+{
+  "_description": "Design patterns consistently rejected by human reviewers. Agents must avoid these.",
+  "_updated": null,
+  "rejected_patterns": [],
+  "low_scoring_patterns": [],
+  "human_feedback": []
+}

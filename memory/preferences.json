@@ -1,0 +1,43 @@
+{
+  "_description": "Learned human design preferences from competition selections. Updated after each human review.",
+  "_updated": "2026-03-10",
+  "layout_preferences": {
+    "favors_temporal_navigation": true,
+    "values_appointment_zoom_concept": true,
+    "likes_split_inspector_for_detail": true,
+    "bento_for_kpi_dashboards": true,
+    "editorial_whitespace_for_luxury": true,
+    "command_palette_as_progressive_enhancement": true
+  },
+  "color_preferences": {
+    "oklch_native_with_hex_fallbacks": true,
+    "warm_palette_mandatory": true,
+    "no_purple_ever": true,
+    "no_pure_black_or_white_backgrounds": true,
+    "olive_gold_primary": "#997a33",
+    "warm_cream_background": "#faf8f4",
+    "espresso_dark_mode": "#1c1917"
+  },
+  "typography_preferences": {
+    "heading_font": "DM Serif Display",
+    "body_font": "Inter",
+    "scale_ratio": 1.333,
+    "scale_name": "Perfect Fourth",
+    "fluid_sizing_with_clamp": true
+  },
+  "motion_preferences": {
+    "four_duration_tiers": true,
+    "fast_150ms": true,
+    "norm_300ms": true,
+    "slow_600ms": true,
+    "reveal_900ms": true,
+    "reduced_motion_mandatory": true
+  },
+  "general_notes": [
+    "User values UX innovation over pure visual score — appointment zoom beat highest-scored board",
+    "User described all 5 boards as 'fucking lovely' — quality bar is high",
+    "Hybrid selections work when each board has a clear differentiator",
+    "Temporal navigation is a strong UX concept for time-centric domains",
+    "Editorial approach creates luxury feel but must coexist with operational density"
+  ]
+}

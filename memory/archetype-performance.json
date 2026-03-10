@@ -1,0 +1,15 @@
+{
+  "_description": "Win rates by layout archetype crossed with domain. Used for smarter archetype assignment in competitions.",
+  "_updated": null,
+  "archetypes": {
+    "editorial": { "wins": 0, "competitions": 0, "domains": {} },
+    "command-palette": { "wins": 0, "competitions": 0, "domains": {} },
+    "timeline": { "wins": 0, "competitions": 0, "domains": {} },
+    "bento": { "wins": 0, "competitions": 0, "domains": {} },
+    "split-inspector": { "wins": 0, "competitions": 0, "domains": {} },
+    "data-console": { "wins": 0, "competitions": 0, "domains": {} },
+    "map-first": { "wins": 0, "competitions": 0, "domains": {} },
+    "conversational": { "wins": 0, "competitions": 0, "domains": {} }
+  },
+  "total_competitions": 0
+}
